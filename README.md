@@ -304,8 +304,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 👤 Author
 
 **Kartavvya**
-- GitHub: [@KRTVY](https://github.com/KRTVY)
-- LinkedIn: [Your Profile](https://linkedin.com/in/YOUR_PROFILE)
+- GitHub: [@KRTVY](https://github.com/Krtvy)
+- LinkedIn: https://www.linkedin.com/in/krtvy/
 - Email: kartavvyajoshi@gmail.com
 
 ---
