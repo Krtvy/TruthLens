@@ -7,7 +7,7 @@ Combines multiple analysis components using weighted voting.
 # IMPORTS
 # ============================================================================
 
-from typing import Dict, List
+from typing import Dict
 import time
 
 # Import all our components

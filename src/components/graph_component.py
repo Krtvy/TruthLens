@@ -8,7 +8,7 @@ Analyzes review structure and coherence patterns.
 # ============================================================================
 
 import re
-from typing import Dict, List
+from typing import Dict
 from .base import BaseComponent
 
 
